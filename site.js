@@ -83,6 +83,6 @@
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { threshold: 0.12 });
-    qa('main h2, .card, .skills > *').forEach(function (n) { n.classList.add('rv'); io.observe(n); });
+    qa('main h2, .card, .skills > *, .rules li, .rows > li, .tl > li, .project').forEach(function (n) { n.classList.add('rv'); io.observe(n); });
   }
 })();

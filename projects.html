@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=9">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
@@ -16,59 +16,113 @@
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="index.html">Akshit Rana</a>
-    <ul><li><a href="index.html">Home</a></li><li><a href="experience.html">Experience</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="skills.html">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
-    <button id="theme" class="icon" type="button" aria-label="Switch between light and dark theme">◐</button>
+    <ul><li><a href="index.html">Home</a></li><li><a href="experience.html">Experience</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="skills.html">Skills</a></li></ul>
+    <button id="theme" class="icon" type="button" aria-label="Switch between light and dark theme">☾</button>
   </div>
 </header>
-<main class="wrap">
+<main>
+<div class="page-band"><div class="wrap">
+  <h1>Projects</h1>
+  <p>The applications I have built and worked on, newest first, and what I did on each one.</p>
+</div></div>
+<div class="wrap">
+  <div class="chips" role="group" aria-label="Filter projects by company" style="margin-top:2.5rem">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="avistos" aria-pressed="false">Avistos</button>
+    <button type="button" data-f="persistent" aria-pressed="false">Persistent</button>
+    <button type="button" data-f="dataglove" aria-pressed="false">Dataglove</button>
+  </div>
 
-<div class="page-head"><h1>Projects</h1><p>The applications I have built and worked on, and the problems each one solves.</p></div>
-<div class="chips" role="group" aria-label="Filter projects by company">
-  <button type="button" data-f="all" aria-pressed="true">All</button>
-  <button type="button" data-f="avistos" aria-pressed="false">Avistos</button>
-  <button type="button" data-f="persistent" aria-pressed="false">Persistent</button>
-  <button type="button" data-f="dataglove" aria-pressed="false">Dataglove</button>
-</div>
-<div class="stack" style="padding-bottom:2rem">
-  <article class="card wide" id="prowizard" data-co="avistos"><div><span class="kicker">Nov 2023 – present</span><p class="meta">Client: <b>OpsArc</b></p></div><div>
-    <h3>ProWizard</h3><p class="meta"><b>Avistos Innovative Solutions</b> · current project</p>
-    <ul class="points">
-      <li>Build front-end screens in ASP.NET Razor views and JavaScript.</li>
-      <li>Write and maintain SQL Server stored procedures, including keeping them in sync across databases.</li>
-      <li>Modernise UI controls, such as moving dropdowns to Select2 while preserving cascading, AJAX-driven behaviour.</li>
-    </ul>
-    <ul class="tags"><li>ASP.NET Core</li><li>C#</li><li>Razor</li><li>JavaScript</li><li>Select2</li><li>SQL Server</li></ul></div></article>
-  <article class="card wide" id="onboarding" data-co="persistent"><div><span class="kicker">Mar 2022 – Nov 2023</span></div><div>
-    <h3>Onboarding</h3><p class="meta"><b>Persistent Systems</b></p>
-    <ul class="points">
-      <li>Create an onboarding for each new hire and track it through to completion.</li>
-      <li>Capture the new hire’s bank details.</li>
-      <li>Assign e-forms, including state withholding forms.</li>
-      <li>Send documents for e-signature through the HelloSign API.</li>
-    </ul>
-    <ul class="tags"><li>HelloSign API</li><li>E-signatures</li><li>E-forms</li><li>Workflow</li></ul></div></article>
-  <article class="card wide" id="travel" data-co="dataglove"><div><span class="kicker">Aug 2019 – Feb 2022</span><p class="meta">Internal project</p></div><div>
-    <h3>Travel</h3><p class="meta"><b>Dataglove IT Solutions</b></p>
-    <ul class="points">
-      <li>Employees create a travel request and add travellers and itineraries.</li>
-      <li>Each request goes to the manager for approval.</li>
-      <li>Once the manager approves, it moves to the vendor team for their approval.</li>
-    </ul>
-    <ul class="tags"><li>Approval workflow</li><li>Internal tool</li></ul></div></article>
+  <article class="project" id="prowizard" data-co="avistos">
+    <dl>
+      <div><dt>Client</dt><dd>OpsArc</dd></div>
+      <div><dt>Duration</dt><dd>Nov 2023 – present</dd></div>
+      <div><dt>Role</dt><dd>Senior Software Engineer</dd></div>
+      <div><dt>Employer</dt><dd>Avistos Innovative Solutions</dd></div>
+    </dl>
+    <div>
+      <h2>ProWizard</h2>
+      <p class="desc">ProWizard is the client web application I build for OpsArc. I work across the stack, from the screens users see to the database procedures behind them.</p>
+      <h3 class="sub">What I worked on</h3>
+      <ul class="points">
+        <li>Build front-end screens in ASP.NET Razor views and JavaScript.</li>
+        <li>Write and maintain SQL Server stored procedures, including keeping them in sync across databases.</li>
+        <li>Modernise UI controls, such as moving dropdowns to Select2 while preserving cascading, AJAX-driven behaviour.</li>
+      </ul>
+      <ul class="tags"><li>ASP.NET Core</li><li>C#</li><li>Razor</li><li>JavaScript</li><li>Select2</li><li>SQL Server</li></ul>
+    </div>
+  </article>
+
+  <article class="project" id="onboarding" data-co="persistent">
+    <dl>
+      <div><dt>Duration</dt><dd>Mar 2022 – Nov 2023</dd></div>
+      <div><dt>Role</dt><dd>Software Engineer</dd></div>
+      <div><dt>Employer</dt><dd>Persistent Systems</dd></div>
+    </dl>
+    <div>
+      <h2>Onboarding</h2>
+      <p class="desc">An employee onboarding application that takes a new hire from first record to signed paperwork.</p>
+      <h3 class="sub">What I worked on</h3>
+      <ul class="points">
+        <li>Create an onboarding for each new hire and track it through to completion.</li>
+        <li>Capture the new hire’s bank details.</li>
+        <li>Assign e-forms, including state withholding forms.</li>
+        <li>Send documents for e-signature through the HelloSign API.</li>
+      </ul>
+      <ul class="tags"><li>HelloSign API</li><li>E-signatures</li><li>E-forms</li><li>Workflow</li></ul>
+    </div>
+  </article>
+
+  <article class="project" id="travel" data-co="dataglove">
+    <dl>
+      <div><dt>Type</dt><dd>Internal project</dd></div>
+      <div><dt>Duration</dt><dd>Aug 2019 – Feb 2022</dd></div>
+      <div><dt>Role</dt><dd>Junior Software Engineer</dd></div>
+      <div><dt>Employer</dt><dd>Dataglove IT Solutions</dd></div>
+    </dl>
+    <div>
+      <h2>Travel</h2>
+      <p class="desc">An internal travel application where employees raise travel requests that go through a two-stage approval.</p>
+      <h3 class="sub">What I worked on</h3>
+      <ul class="points">
+        <li>Employees create a travel request and add travellers and itineraries.</li>
+        <li>Each request goes to the manager for approval.</li>
+        <li>Once the manager approves, it moves to the vendor team for their approval.</li>
+      </ul>
+      <ul class="tags"><li>Approval workflow</li><li>Internal tool</li></ul>
+      <figure class="flow">
+      <div class="flow-head"><b>Travel request</b><span>REQ-1024</span></div>
+      <ol class="steps">
+        <li><i class="dot"></i><div><span class="st">Request created</span><small>Travellers and itinerary added</small></div><span class="tag">Waiting</span></li>
+        <li><i class="dot"></i><div><span class="st">Manager approval</span><small>Reporting manager signs off</small></div><span class="tag">Waiting</span></li>
+        <li><i class="dot"></i><div><span class="st">Vendor team approval</span><small>Bookings checked and confirmed</small></div><span class="tag">Waiting</span></li>
+        <li><i class="dot"></i><div><span class="st">Trip ready</span><small>Traveller notified</small></div><span class="tag">Waiting</span></li>
+      </ol>
+      <figcaption><span id="flow-status" aria-live="polite">How the approval flow works. Press Run.</span><button id="run" class="btn main sm" type="button">Run</button></figcaption>
+    </figure>
+    </div>
+  </article>
 </div>
 </main>
-<div class="wrap">
-<section id="contact" class="contact">
-  <h2>Get in touch</h2>
-  <a class="big" href="mailto:jatrana.akshit@gmail.com">jatrana.akshit@gmail.com</a>
-  <p>Phone: <a href="tel:+919873221117">+91 98732 21117</a> · Noida, Uttar Pradesh, India</p>
-  <div class="btns" style="margin-top:1.25rem">
-    <a class="btn" href="https://www.linkedin.com/in/akshitjatrana" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    <a class="btn" href="https://github.com/akshitjatrana" target="_blank" rel="noopener noreferrer">GitHub</a>
+<footer class="sitefoot" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p><a href="mailto:jatrana.akshit@gmail.com">jatrana.akshit@gmail.com</a></p>
+      <p><a href="https://www.linkedin.com/in/akshitjatrana" target="_blank" rel="noopener noreferrer">linkedin.com/in/akshitjatrana</a></p>
+      <p><a href="https://github.com/akshitjatrana" target="_blank" rel="noopener noreferrer">github.com/akshitjatrana</a></p>
+      <p>+91 98732 21117</p>
+      <p>Noida, Uttar Pradesh, India</p>
+    </div>
+    <div>
+      <p class="name">Akshit Rana</p>
+      <p>Senior Software Engineer, Avistos</p>
+      <p>Microsoft Certified: Azure Fundamentals and Azure Data Fundamentals</p>
+      <p class="note">Open to collaborating on impactful tech projects and mentoring junior developers.</p>
+      <p class="note">© 2026 Akshit Rana</p>
+    </div>
   </div>
-</section>
-<footer class="foot">© 2026 Akshit Rana. Senior Software Engineer, Avistos Innovative Solutions.</footer>
-</div>
-<script src="site.js?v=7"></script>
+</footer>
+<script src="site.js?v=9"></script>
 </body>
 </html>
