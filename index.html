@@ -3,140 +3,111 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0B3C6F">
 <title>Akshit Rana | Senior Software Engineer</title>
-<meta name="description" content="Akshit Rana is a Senior Software Engineer at Avistos building secure, scalable web applications with ASP.NET Core, C#, SQL Server and Azure.">
+<meta name="description" content="Akshit Rana, Senior Software Engineer at Avistos. ASP.NET Core, C#, SQL Server and Azure.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=6">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=7">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
-<header class="site-header">
+<div id="bar" aria-hidden="true"></div>
+<header class="nav">
   <div class="wrap">
     <a class="brand" href="index.html">Akshit Rana</a>
-    <nav class="site-nav" aria-label="Main">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="experience.html">Experience</a>
-      <a href="skills.html">Skills &amp; credentials</a>
-      <a href="https://www.linkedin.com/in/akshitjatrana">LinkedIn</a>
-    </nav>
+    <ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="experience.html">Experience</a></li><li><a href="projects.html">Projects</a></li><li><a href="skills.html">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+    <button id="theme" class="icon" type="button" aria-label="Switch between light and dark theme">◐</button>
   </div>
 </header>
-<main>
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <h1>Akshit Rana</h1>
-        <p class="role">Senior Software Engineer at Avistos</p>
-        <p class="lede">I build secure, scalable web applications on the Microsoft stack: ASP.NET Core and C# on the server, SQL Server for the data, and Azure in the cloud. I have been shipping production software since 2019.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="experience.html">View experience</a>
-          <a class="btn btn-secondary" href="https://www.linkedin.com/in/akshitjatrana">Connect on LinkedIn</a>
-        </div>
-      </div>
-      <div class="avatar" aria-hidden="true">AR<img src="assets/profile.jpg" alt="" onerror="this.remove()"></div>
-    </div>
-    <dl class="facts">
-      <div><dt>Current role</dt><dd>Senior Software Engineer</dd></div>
-      <div><dt>Company</dt><dd>Avistos</dd></div>
-      <div><dt>Focus</dt><dd>.NET Core, SQL Server, Azure</dd></div>
-      <div><dt>Based in</dt><dd>Noida, Uttar Pradesh, India</dd></div>
-    </dl>
-  </div>
-</section>
+<main class="wrap">
 
-<section class="career" aria-labelledby="career-h">
-  <div class="wrap">
-    <h2 id="career-h">Career so far</h2>
-    <div class="career-bar" role="img" aria-label="Career timeline: Dataglove IT Solutions 2019 to 2022, Persistent Systems 2022 to 2023, Avistos 2023 to present.">
-      <span class="c1"></span><span class="c2"></span><span class="c3"></span>
-    </div>
-    <div class="career-legend">
-      <div class="c1"><strong>Dataglove IT Solutions</strong><small>Junior Software Engineer, 2019–2022</small></div>
-      <div class="c2"><strong>Persistent Systems</strong><small>Software Engineer, 2022–2023</small></div>
-      <div class="c3"><strong>Avistos</strong><small>Senior Software Engineer, 2023–present</small></div>
+<div class="hero">
+  <div>
+    <h1>Akshit Rana</h1>
+    <p class="typed" aria-live="off">I build <span id="typed"></span><i class="caret" aria-hidden="true"></i></p>
+    <p class="lede">Senior Software Engineer at Avistos. I build secure, scalable web applications on the Microsoft stack, with ASP.NET Core and C# on the server, SQL Server for the data, and Azure in the cloud.</p>
+    <div class="btns"><a class="btn main" href="projects.html">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+    <div class="stats">
+      <div><b data-count="7" data-suffix="+">7+</b><span>years building software</span></div>
+      <div><b data-count="3">3</b><span>companies</span></div>
+      <div><b data-count="2">2</b><span>Microsoft certifications</span></div>
     </div>
   </div>
-</section>
-
-<div class="wrap">
-  <section class="block" aria-labelledby="about-h">
-    <h2 id="about-h">About me</h2>
-    <div class="prose">
-      <p>I’m a Senior Software Engineer at Avistos Innovative Solutions. My work centres on Microsoft technologies, ASP.NET Core, C# and SQL Server, and I have hands-on experience with microservices and integrating third-party APIs into existing products.</p>
-      <p>What I enjoy most is solving real business problems with clean, maintainable code and backend systems that scale. I have worked across several domains and handled the full development cycle, from system design and API development through deployment and performance optimisation.</p>
-      <p>Alongside my work, I’m studying for a Master of Computer Applications to deepen my engineering knowledge and grow into software architecture and cloud infrastructure.</p>
-    </div>
-  </section>
-
-  <section class="block" aria-labelledby="work-h">
-    <h2 id="work-h">What I work on</h2>
-    <div class="areas">
-      <div><h3>Backend and APIs</h3><p>REST APIs and services in ASP.NET Core and C#, including microservice-based designs.</p></div>
-      <div><h3>Data</h3><p>SQL Server schema, stored procedures and queries, with Entity Framework in the application layer.</p></div>
-      <div><h3>Front end</h3><p>Web UI with Razor views, JavaScript, HTML and CSS, wired to the backend it depends on.</p></div>
-      <div><h3>Integrations</h3><p>Third-party services such as HelloSign for e-signatures and Checkr for background checks, tested locally with Ngrok.</p></div>
-      <div><h3>Cloud</h3><p>Azure, backed by Microsoft certifications in Azure Fundamentals and Azure Data Fundamentals.</p></div>
-      <div><h3>Reliability</h3><p>Structured logging with Serilog and performance tuning to keep production systems healthy.</p></div>
-    </div>
-  </section>
-
-  </div>
-
-<section class="band" aria-labelledby="cert-h">
-  <div class="wrap">
-    <h2 id="cert-h">Certifications</h2>
-    <ul class="cert-list">
-      <li>
-        <a class="badge" href="https://learn.microsoft.com/api/credentials/share/en-gb/23065478/7E2ADC500536C87A?sharingId=9A0B64B459C7546B" target="_blank" rel="noopener" title="Verify credential"><img width="120" height="120" src="assets/badge-azure-fundamentals.svg" alt="Microsoft Certified: Azure Fundamentals badge" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="badge-text"><small>Microsoft Certified</small>Azure Fundamentals</span></a>
-        <div>
-          <p class="cert-name">Microsoft Certified: Azure Fundamentals</p>
-          <p class="cert-date">Issued December 2022</p>
-          <a href="https://learn.microsoft.com/api/credentials/share/en-gb/23065478/7E2ADC500536C87A?sharingId=9A0B64B459C7546B" target="_blank" rel="noopener">Verify credential</a>
-        </div>
-      </li>
-      <li>
-        <a class="badge" href="https://learn.microsoft.com/api/credentials/share/en-gb/23065478/7CBC2702BB4C463B?sharingId=9A0B64B459C7546B" target="_blank" rel="noopener" title="Verify credential"><img width="120" height="120" src="assets/badge-azure-data-fundamentals.png" alt="Microsoft Certified: Azure Data Fundamentals badge" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="badge-text"><small>Microsoft Certified</small>Azure Data Fundamentals</span></a>
-        <div>
-          <p class="cert-name">Microsoft Certified: Azure Data Fundamentals</p>
-          <p class="cert-date">Issued April 2026</p>
-          <a href="https://learn.microsoft.com/api/credentials/share/en-gb/23065478/7CBC2702BB4C463B?sharingId=9A0B64B459C7546B" target="_blank" rel="noopener">Verify credential</a>
-        </div>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<div class="wrap">
-  <section class="block" aria-labelledby="explore-h">
-    <h2 id="explore-h">Explore</h2>
-    <ul class="explore">
-      <li><a class="explore-title" href="experience.html">Experience</a><p>Three roles at three companies since 2019.</p></li>
-      <li><a class="explore-title" href="skills.html">Skills &amp; credentials</a><p>The technology I build with, my Microsoft certifications, and my education.</p></li>
-    </ul>
-  </section>
+  <figure class="flow">
+    <div class="flow-head"><b>Travel request</b><span>REQ-1024</span></div>
+    <ol class="steps">
+      <li><i class="dot"></i><div><span class="st">Request created</span><small>Travellers and itinerary added</small></div><span class="tag">Waiting</span></li>
+      <li><i class="dot"></i><div><span class="st">Manager approval</span><small>Reporting manager signs off</small></div><span class="tag">Waiting</span></li>
+      <li><i class="dot"></i><div><span class="st">Vendor team approval</span><small>Bookings checked and confirmed</small></div><span class="tag">Waiting</span></li>
+      <li><i class="dot"></i><div><span class="st">Trip ready</span><small>Traveller notified</small></div><span class="tag">Waiting</span></li>
+    </ol>
+    <figcaption><span id="flow-status" aria-live="polite">The kind of approval flow I build. Press Run.</span><button id="run" class="btn main sm" type="button">Run</button></figcaption>
+  </figure>
 </div>
-</main>
-<footer class="site-footer">
-  <div class="wrap footer-grid">
+
+<section id="about">
+  <h2>About</h2>
+  <div class="about">
     <div>
-      <h2 class="footer-h">Get in touch</h2>
-      <p><a href="mailto:jatrana.akshit@gmail.com">jatrana.akshit@gmail.com</a></p>
-      <p><a href="https://www.linkedin.com/in/akshitjatrana">linkedin.com/in/akshitjatrana</a></p>
-      <p><a href="https://github.com/akshitjatrana">github.com/akshitjatrana</a></p>
-      <p><a class="plain" href="tel:+919873221117">+91 98732 21117</a></p>
-      <p>Noida, Uttar Pradesh, India</p>
+      <p>I’m a Senior Software Engineer at Avistos Innovative Solutions. My work centres on Microsoft technologies, ASP.NET Core, C# and SQL Server, and I have hands-on experience with microservices and integrating third-party APIs into existing products.</p>
+      <p>What I enjoy most is solving real business problems with clean, maintainable code and backend systems that scale. I have handled the full development cycle, from system design and API development through deployment and performance optimisation.</p>
+      <p>Alongside my work, I’m studying for a Master of Computer Applications to grow into software architecture and cloud infrastructure.</p>
     </div>
     <div>
-      <p class="footer-name">Akshit Rana</p>
-      <p>Senior Software Engineer</p>
-      <p>Microsoft Certified: Azure Fundamentals</p>
-      <p class="footer-note">Open to collaborating on impactful tech projects and mentoring junior developers.</p>
-      <p class="footer-note">© 2026 Akshit Rana</p>
+      <div class="profile"><div class="avatar" aria-hidden="true">AR<img src="assets/profile.jpg" alt="" onerror="this.remove()"></div><div><b>Akshit Rana</b><br><span class="muted">Noida, Uttar Pradesh</span></div></div>
+      <dl class="facts">
+        <dt>Role</dt><dd>Senior Software Engineer</dd>
+        <dt>Company</dt><dd>Avistos</dd>
+        <dt>Current project</dt><dd>ProWizard, for OpsArc</dd>
+        <dt>Studying</dt><dd>MCA, Mangalayatan University</dd>
+      </dl>
     </div>
   </div>
-</footer>
+</section>
+
+<section>
+  <h2>What I work on</h2>
+  <div class="grid3">
+    <article class="card"><h3>Backend and APIs</h3><p>REST APIs and services in ASP.NET Core and C#, including microservice-based designs.</p></article>
+    <article class="card"><h3>Data</h3><p>SQL Server schema, stored procedures and queries, with Entity Framework in the application layer.</p></article>
+    <article class="card"><h3>Front end</h3><p>Web UI with Razor views, JavaScript, HTML and CSS, wired to the backend it depends on.</p></article>
+    <article class="card"><h3>Workflows</h3><p>Multi-step approval flows: requests, manager sign-off, vendor review and status tracking.</p></article>
+    <article class="card"><h3>Integrations</h3><p>Third-party services such as HelloSign for e-signatures, tested locally with Ngrok.</p></article>
+    <article class="card"><h3>Cloud and reliability</h3><p>Azure, structured logging with Serilog, and performance tuning in production.</p></article>
+  </div>
+</section>
+
+<section>
+  <h2>Featured projects</h2>
+  <div class="grid3">
+    <article class="card accent"><span class="kicker">OpsArc · Avistos</span><h3>ProWizard</h3><p>The client web application I build today, front end to database.</p></article>
+    <article class="card accent"><span class="kicker">Persistent Systems</span><h3>Onboarding</h3><p>New-hire onboarding with bank details, e-forms and HelloSign e-signatures.</p></article>
+    <article class="card accent"><span class="kicker">Dataglove IT Solutions</span><h3>Travel</h3><p>Travel requests with travellers, itineraries and a two-stage approval.</p></article>
+  </div>
+  <a class="role-link" href="projects.html">All project details →</a>
+</section>
+
+<section>
+  <h2>Certifications</h2>
+  <div class="certs">
+    <article class="card cert"><a class="badge" href="https://learn.microsoft.com/api/credentials/share/en-gb/23065478/7E2ADC500536C87A?sharingId=9A0B64B459C7546B" target="_blank" rel="noopener noreferrer" title="Verify credential"><img width="110" height="110" src="assets/badge-azure-fundamentals.svg" alt="Microsoft Certified: Azure Fundamentals badge" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="badge-text">Azure Fundamentals</span></a><div><span class="kicker">Microsoft · Dec 2022</span><h3>Azure Fundamentals (AZ-900)</h3><a class="verify" href="https://learn.microsoft.com/api/credentials/share/en-gb/23065478/7E2ADC500536C87A?sharingId=9A0B64B459C7546B" target="_blank" rel="noopener noreferrer">Verify credential</a></div></article>
+    <article class="card cert"><a class="badge" href="https://learn.microsoft.com/api/credentials/share/en-gb/23065478/7CBC2702BB4C463B?sharingId=9A0B64B459C7546B" target="_blank" rel="noopener noreferrer" title="Verify credential"><img width="110" height="110" src="assets/badge-azure-data-fundamentals.png" alt="Microsoft Certified: Azure Data Fundamentals badge" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="badge-text">Azure Data Fundamentals</span></a><div><span class="kicker">Microsoft · Apr 2026</span><h3>Azure Data Fundamentals</h3><a class="verify" href="https://learn.microsoft.com/api/credentials/share/en-gb/23065478/7CBC2702BB4C463B?sharingId=9A0B64B459C7546B" target="_blank" rel="noopener noreferrer">Verify credential</a></div></article>
+  </div>
+</section>
+</main>
+<div class="wrap">
+<section id="contact" class="contact">
+  <h2>Get in touch</h2>
+  <a class="big" href="mailto:jatrana.akshit@gmail.com">jatrana.akshit@gmail.com</a>
+  <p>Phone: <a href="tel:+919873221117">+91 98732 21117</a> · Noida, Uttar Pradesh, India</p>
+  <div class="btns" style="margin-top:1.25rem">
+    <a class="btn" href="https://www.linkedin.com/in/akshitjatrana" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a class="btn" href="https://github.com/akshitjatrana" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+</section>
+<footer class="foot">© 2026 Akshit Rana. Senior Software Engineer, Avistos Innovative Solutions.</footer>
+</div>
+<script src="site.js?v=7"></script>
 </body>
 </html>

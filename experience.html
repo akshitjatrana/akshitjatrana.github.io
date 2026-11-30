@@ -3,73 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0B3C6F">
 <title>Experience | Akshit Rana</title>
-<meta name="description" content="Akshit Rana is a Senior Software Engineer at Avistos building secure, scalable web applications with ASP.NET Core, C#, SQL Server and Azure.">
+<meta name="description" content="Akshit Rana, Senior Software Engineer at Avistos. ASP.NET Core, C#, SQL Server and Azure.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=6">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=7">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
-<header class="site-header">
+<div id="bar" aria-hidden="true"></div>
+<header class="nav">
   <div class="wrap">
     <a class="brand" href="index.html">Akshit Rana</a>
-    <nav class="site-nav" aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="experience.html" aria-current="page">Experience</a>
-      <a href="skills.html">Skills &amp; credentials</a>
-      <a href="https://www.linkedin.com/in/akshitjatrana">LinkedIn</a>
-    </nav>
+    <ul><li><a href="index.html">Home</a></li><li><a href="experience.html" aria-current="page">Experience</a></li><li><a href="projects.html">Projects</a></li><li><a href="skills.html">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+    <button id="theme" class="icon" type="button" aria-label="Switch between light and dark theme">◐</button>
   </div>
 </header>
-<main>
-<div class="wrap">
-  <div class="page-head">
-    <h1>Experience</h1>
-    <p>Software engineering roles in Noida since 2019, most recent first.</p>
-  </div>
-  <section class="block" aria-label="Roles">
-    <ol class="timeline">
-      <li class="current">
-        <h2 style="margin:0 0 .25rem">Senior Software Engineer</h2>
-        <p class="when"><span class="org">Avistos</span>, Noida, November 2023 to present</p>
-        <ul>
-          <li>Develop OpsArc, a web application spanning front-end UI (Razor views and JavaScript) and the SQL Server database behind it.</li>
-          <li>Build and maintain SQL Server stored procedures and keep them in sync across databases.</li>
-          <li>Integrate third-party services including HelloSign and Checkr, with structured logging through Serilog.</li>
-        </ul>
-      </li>
-      <li>
-        <h2 style="margin:0 0 .25rem">Software Engineer</h2>
-        <p class="when"><span class="org">Persistent Systems</span>, Noida, March 2022 to November 2023</p>
-      </li>
-      <li>
-        <h2 style="margin:0 0 .25rem">Junior Software Engineer</h2>
-        <p class="when"><span class="org">Dataglove IT Solutions</span>, Noida, August 2019 to February 2022</p>
-      </li>
-    </ol>
-  </section>
+<main class="wrap">
+
+<div class="page-head"><h1>Experience</h1><p>Seven years of software engineering across three companies in Noida, most recent first.</p></div>
+<div class="stack" style="padding-bottom:2rem">
+  <article class="card wide"><div><span class="kicker">Nov 2023 – present</span></div><div>
+    <h3>Senior Software Engineer</h3><p class="meta"><b>Avistos Innovative Solutions</b> · Noida</p>
+    <ul class="points">
+      <li>Develop ProWizard for the client OpsArc, across the front end (Razor views and JavaScript) and the SQL Server database behind it.</li>
+      <li>Write and maintain SQL Server stored procedures and keep them in sync across databases.</li>
+      <li>Modernise UI controls, such as moving dropdowns to Select2 while keeping cascading behaviour intact.</li>
+    </ul>
+    <a class="role-link" href="projects.html#prowizard">About ProWizard →</a></div></article>
+  <article class="card wide"><div><span class="kicker">Mar 2022 – Nov 2023</span></div><div>
+    <h3>Software Engineer</h3><p class="meta"><b>Persistent Systems</b> · Noida</p>
+    <ul class="points">
+      <li>Worked on an employee onboarding application: creating onboardings, capturing bank details and assigning e-forms.</li>
+      <li>Handled state withholding forms as part of the onboarding packet.</li>
+      <li>Integrated the HelloSign API so new hires could e-sign their documents.</li>
+    </ul>
+    <a class="role-link" href="projects.html#onboarding">About Onboarding →</a></div></article>
+  <article class="card wide"><div><span class="kicker">Aug 2019 – Feb 2022</span></div><div>
+    <h3>Junior Software Engineer</h3><p class="meta"><b>Dataglove IT Solutions</b> · Noida</p>
+    <ul class="points">
+      <li>Worked on an internal travel application where employees create travel requests and add travellers and itineraries.</li>
+      <li>Built the approval flow: manager approval first, then vendor team approval.</li>
+    </ul>
+    <a class="role-link" href="projects.html#travel">About Travel →</a></div></article>
 </div>
 </main>
-<footer class="site-footer">
-  <div class="wrap footer-grid">
-    <div>
-      <h2 class="footer-h">Get in touch</h2>
-      <p><a href="mailto:jatrana.akshit@gmail.com">jatrana.akshit@gmail.com</a></p>
-      <p><a href="https://www.linkedin.com/in/akshitjatrana">linkedin.com/in/akshitjatrana</a></p>
-      <p><a href="https://github.com/akshitjatrana">github.com/akshitjatrana</a></p>
-      <p><a class="plain" href="tel:+919873221117">+91 98732 21117</a></p>
-      <p>Noida, Uttar Pradesh, India</p>
-    </div>
-    <div>
-      <p class="footer-name">Akshit Rana</p>
-      <p>Senior Software Engineer</p>
-      <p>Microsoft Certified: Azure Fundamentals</p>
-      <p class="footer-note">Open to collaborating on impactful tech projects and mentoring junior developers.</p>
-      <p class="footer-note">© 2026 Akshit Rana</p>
-    </div>
+<div class="wrap">
+<section id="contact" class="contact">
+  <h2>Get in touch</h2>
+  <a class="big" href="mailto:jatrana.akshit@gmail.com">jatrana.akshit@gmail.com</a>
+  <p>Phone: <a href="tel:+919873221117">+91 98732 21117</a> · Noida, Uttar Pradesh, India</p>
+  <div class="btns" style="margin-top:1.25rem">
+    <a class="btn" href="https://www.linkedin.com/in/akshitjatrana" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a class="btn" href="https://github.com/akshitjatrana" target="_blank" rel="noopener noreferrer">GitHub</a>
   </div>
-</footer>
+</section>
+<footer class="foot">© 2026 Akshit Rana. Senior Software Engineer, Avistos Innovative Solutions.</footer>
+</div>
+<script src="site.js?v=7"></script>
 </body>
 </html>
